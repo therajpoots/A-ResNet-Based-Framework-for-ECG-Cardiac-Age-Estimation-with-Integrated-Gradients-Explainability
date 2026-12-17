@@ -23,7 +23,6 @@
 !/outputs/cohort_metadata.csv
 
 /make_weight_editing_paper/*
-!/make_weight_editing_paper/make_figures.py
 !/make_weight_editing_paper/analysis/
 /make_weight_editing_paper/analysis/_ig_cache/
 !/make_weight_editing_paper/verification/

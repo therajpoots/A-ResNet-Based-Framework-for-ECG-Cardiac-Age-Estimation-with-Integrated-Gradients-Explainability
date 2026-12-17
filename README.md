@@ -28,7 +28,6 @@ External MAE reductions by the transfer model were 9.9% (LUDB), 10.8% (Chapman�
 | `weight_audit_2026-11-19/` | Experiment A: rule-based edits (checkpoint interpolation, late-filter edits, readout sign repair), protocol, results and per-ECG predictions. See `RESULTS.md`. |
 | `weight_target_20pct/` | Experiment B: the agent's diagnostic readout edit, the limb-lead projection, closed-form readout refits and the transfer-learning comparators. Protocol (`PROTOCOL.md`, `model_lock.json`), scripts, results, per-ECG predictions and fitted heads (`models/`). See `REPRODUCE.md` and `INFERENCE.md`. |
 | `make_weight_editing_paper/analysis/` | `reviewer_analyses.py` (age-bias correction, sex subgroups), `ig_xai_analysis.py` and `xai_models.py` (integrated gradients), and their result tables (`xai/`). |
-| `make_weight_editing_paper/make_figures.py` | Regenerates Figures 1–8 of the manuscript from the result files. |
 | `utils/model.py` | ResNet-1D architecture of the supplied network. |
 | `outputs/cohort_metadata.csv`, `splits/` | PTB-XL eligibility (ages 18–89 years) and the patient-level fold assignment. |
 | `provenance/` | Session provenance of the agent's edit and a bit-exact independent replay. |
@@ -56,7 +55,6 @@ pip install -r requirements.txt          # Python 3.12; PyTorch 2.6 with CUDA 12
 2. Experiment B: follow `weight_target_20pct/REPRODUCE.md` (development, `selection.py lock`, frozen evaluation and `report_results.py`).
 3. Age-bias and subgroup analyses: `python make_weight_editing_paper/analysis/reviewer_analyses.py`.
 4. Attributions (GPU recommended, about 30 minutes on a 4 GB laptop GPU): `python make_weight_editing_paper/analysis/ig_xai_analysis.py`.
-5. Figures: `python make_weight_editing_paper/make_figures.py`.
 
 ## Use of artificial intelligence
 
