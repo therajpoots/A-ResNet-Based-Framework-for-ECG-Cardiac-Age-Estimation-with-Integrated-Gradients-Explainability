@@ -1,0 +1,20 @@
+{
+  "candidate": "repair_head_signs",
+  "rule": "Replace each sign-reversing final-layer coefficient with its two-snapshot midpoint.",
+  "targeted_sha256": "01ee0c48250090b3e163a3ef811355ebd9b777241cf9795d091cda6cf3d68dc9",
+  "original_sha256": "1e55d013bacee42a9cb6d39f1cb85797c272d94319d21e599c4e04c28d52d445",
+  "reference_sha256": "cf72c8beea4591e301eb2e2695724d3ce38b055adbd8cddc0fb3a7ecede7f123",
+  "protocol_sha256": "09a2617c094d1c277485c5dacb96bcb1bbbfc89a5afab24822a1b391b83873a7",
+  "screen_improvement": 0.0015232424830475821,
+  "confirmation_improvement": 0.0008810933761687068,
+  "passed_both_validation_parts": true,
+  "changed_channels": 9,
+  "changed_parameters": 9,
+  "changed_by_tensor": {
+    "fc.weight": 9
+  },
+  "original_total_parameters": 8737921,
+  "changed_buffers": 0,
+  "torch_version": "2.6.0+cu124",
+  "device": "cuda"
+}

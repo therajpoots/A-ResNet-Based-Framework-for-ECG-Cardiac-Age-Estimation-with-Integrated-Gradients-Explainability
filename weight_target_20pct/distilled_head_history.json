@@ -1,0 +1,14 @@
+[
+  {
+    "ridge_penalty": 300.0,
+    "screen_mae": 7.924871921539307
+  },
+  {
+    "ridge_penalty": 2000.0,
+    "screen_mae": 7.9194183349609375
+  },
+  {
+    "ridge_penalty": 10000.0,
+    "screen_mae": 7.9128217697143555
+  }
+]

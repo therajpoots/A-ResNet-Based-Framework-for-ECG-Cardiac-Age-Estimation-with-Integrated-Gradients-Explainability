@@ -1,0 +1,11 @@
+{
+  "raw_records": 1631,
+  "eligible_paired_records": 1620,
+  "age_min": 26.0,
+  "age_max": 89.0,
+  "predictions_sha256": "651e0277f2894207a52d86ed8c00dd280533b228ef1c81486b25292aa0065d83",
+  "targeted_sha256": "01ee0c48250090b3e163a3ef811355ebd9b777241cf9795d091cda6cf3d68dc9",
+  "original_model_only_uses_waveforms": true,
+  "preprocessing": "scratch/run_sami_validation.py",
+  "device": "cuda"
+}

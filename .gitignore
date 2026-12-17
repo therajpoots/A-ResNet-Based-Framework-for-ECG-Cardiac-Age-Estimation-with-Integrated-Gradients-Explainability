@@ -1,0 +1,47 @@
+# This repository publishes only the code, protocols and result files of the study.
+# Everything else in the working folder (raw data, waveform caches, model weights, manuscripts,
+# local environments) is ignored by default and listed back in explicitly below.
+/*
+!/.gitignore
+!/.gitmodules
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/utils/
+!/outputs/
+!/splits/
+!/provenance/
+!/weight_audit_2026-11-19/
+!/weight_target_20pct/
+!/make_weight_editing_paper/
+
+# Only the network definition is part of this study.
+/utils/*
+!/utils/model.py
+
+/outputs/*
+!/outputs/cohort_metadata.csv
+
+/make_weight_editing_paper/*
+!/make_weight_editing_paper/make_figures.py
+!/make_weight_editing_paper/analysis/
+/make_weight_editing_paper/analysis/_ig_cache/
+!/make_weight_editing_paper/verification/
+/make_weight_editing_paper/verification/*
+!/make_weight_editing_paper/verification/recomputed_metrics.json
+
+# Large arrays, weights and caches
+/weight_target_20pct/assets/
+/weight_target_20pct/plot_cache/
+/weight_target_20pct/journal_assessment/
+/weight_target_20pct/*.npy
+/weight_target_20pct/*.pth
+/weight_target_20pct/LVEF.csv
+/weight_target_20pct/ptbxl_label*.csv
+/weight_target_20pct/fontlist*.json
+/weight_audit_2026-11-19/*.pth
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+/weight_target_20pct/*.zip

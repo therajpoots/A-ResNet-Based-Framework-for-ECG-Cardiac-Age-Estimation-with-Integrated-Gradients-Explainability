@@ -1,0 +1,10 @@
+# Python 3.12. Networks were run with PyTorch 2.6 (CUDA 12.4); statistics with the packages below.
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.9
+scikit-learn>=1.5
+catboost>=1.2
+torch>=2.6
+wfdb>=4.1
+h5py>=3.10

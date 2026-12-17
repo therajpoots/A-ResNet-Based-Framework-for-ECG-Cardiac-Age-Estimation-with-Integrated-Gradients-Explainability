@@ -1,0 +1,11 @@
+{
+  "all_records": 10103,
+  "unique_fingerprints": 10090,
+  "repeated_groups": 13,
+  "repeat_groups_with_different_labels": 0,
+  "supplied_mae_after_deduplication": 9.400421158671952,
+  "selected_mae_after_deduplication": 8.387685808128833,
+  "reduction_percent_after_deduplication": 10.773297636870915,
+  "rule": "first record in the original sorted header order per identical fingerprint",
+  "prediction_sha256": "e7fe18a7f54618a0287ea9eb1df5ed10bdfecf3efdb17d8135918c0e7e414b3d"
+}

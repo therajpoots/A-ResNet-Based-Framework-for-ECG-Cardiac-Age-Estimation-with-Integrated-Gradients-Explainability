@@ -1,0 +1,17 @@
+{
+  "test": {
+    "records": 2151,
+    "max_baseline_discrepancy": 3.811035156786602e-06,
+    "earlier_blend_mae": 8.165520860892792
+  },
+  "chapman": {
+    "records": 10103,
+    "max_baseline_discrepancy": 1.9299072263834205e-05,
+    "earlier_blend_mae": 9.261558942012265
+  },
+  "sami": {
+    "records": 1620,
+    "max_baseline_discrepancy": 1.1113281246366569e-05,
+    "earlier_blend_mae": 10.182657902329057
+  }
+}

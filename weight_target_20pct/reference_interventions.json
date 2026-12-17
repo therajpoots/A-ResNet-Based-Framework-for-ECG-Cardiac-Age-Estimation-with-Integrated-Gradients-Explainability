@@ -1,0 +1,72 @@
+{
+  "source": "https://rikiyat.github.io/blog/weight-space-programming/",
+  "source_type": "November 2026 research blog",
+  "limb_projection": {
+    "fraction_limb_kernel_squared_norm_in_null_space": 0.18659182725220105,
+    "changed_learned_entries": 5760
+  },
+  "synthetic_null_space_stress": {
+    "supplied": {
+      "median_absolute_prediction_shift_years": 0.2705650329589844,
+      "maximum_absolute_prediction_shift_years": 2.1254539489746094
+    },
+    "limb_projection": {
+      "median_absolute_prediction_shift_years": 0.0,
+      "maximum_absolute_prediction_shift_years": 7.62939453125e-06
+    },
+    "limb_sham": {
+      "median_absolute_prediction_shift_years": 0.2670326232910156,
+      "maximum_absolute_prediction_shift_years": 1.3636054992675781
+    }
+  },
+  "contrast_head": {
+    "selected_channels_zero_based": [
+      351,
+      164,
+      28,
+      218,
+      256,
+      501,
+      472,
+      406,
+      66,
+      106,
+      76,
+      322,
+      462,
+      502,
+      95,
+      308
+    ],
+    "weight_deltas": [
+      0.16545741374657763,
+      0.22487571979725382,
+      0.1819189182206616,
+      0.12204349741973543,
+      -0.37022586776535643,
+      0.24536409328130518,
+      0.000148929142612302,
+      0.0011433790532345332,
+      0.00618588429953562,
+      -0.010173912785196113,
+      -0.007981145807917188,
+      0.0048869273973812235,
+      0.15759630092477558,
+      -0.009226101596367347,
+      0.15739772474689817,
+      -0.007644735423401001
+    ],
+    "bias_delta": -0.37745733098095635,
+    "matched_bins": 12,
+    "diagnostic_ecgs": 2048
+  },
+  "validation_mae": {
+    "original": 8.128060884815667,
+    "limb_projection": 8.12811934523019,
+    "limb_sham": 8.805920289560285,
+    "contrast_head": 8.124945840066191,
+    "head_sham": 8.137291790173157
+  },
+  "limb_sha256": "28b6a8f7011ebcf1bb404d98fa5945dc3b4c32e7a77b3626d965540adcd92611",
+  "head_sha256": "1181fe03f9376f8a0e1fc44a0372b44883b438b8baaff7691b0ca3cf4ba000d8"
+}

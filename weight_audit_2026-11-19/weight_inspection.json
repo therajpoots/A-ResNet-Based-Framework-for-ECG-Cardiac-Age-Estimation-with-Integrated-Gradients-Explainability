@@ -1,0 +1,161 @@
+{
+  "original_file": "best_model.pth",
+  "original_sha256": "1e55d013bacee42a9cb6d39f1cb85797c272d94319d21e599c4e04c28d52d445",
+  "earlier_file": "checkpoint_epoch_10.pth",
+  "earlier_sha256": "cf72c8beea4591e301eb2e2695724d3ce38b055adbd8cddc0fb3a7ecede7f123",
+  "original_epoch_1_based": 17,
+  "earlier_epoch_1_based": 10,
+  "original_saved_val_mae": 8.128059387207031,
+  "earlier_saved_val_mae": 8.959010124206543,
+  "same_saved_config": true,
+  "training_config": {
+    "data_dir": "D:\\data from previous laptop\\d drive data\\RESEARCH\\ptb-xl-a-large-publicly-available-electrocardiography-dataset-1.0.3",
+    "output_dir": "D:\\data from previous laptop\\d drive data\\CArdiac AGE\\outputs",
+    "sampling_rate": 100,
+    "signal_length": 1000,
+    "batch_size": 64,
+    "num_workers": 0,
+    "num_epochs": 50,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "early_stopping_patience": 15
+  },
+  "float_tensors_checked": 102,
+  "bn_counters_original": [
+    4556
+  ],
+  "bn_counters_earlier": [
+    2680
+  ],
+  "nonfinite_entries": 0,
+  "nonpositive_running_variances": 0,
+  "trainable_coefficients": 8737921,
+  "filter_cosines": [
+    {
+      "tensor": "conv1.weight",
+      "relative_change": 0.36576105603250036,
+      "channel_cos_min": 0.9131520943893117,
+      "channel_cos_median": 0.9608473605657846
+    },
+    {
+      "tensor": "layer1.0.conv1.weight",
+      "relative_change": 0.4805417416854163,
+      "channel_cos_min": 0.8595830494520591,
+      "channel_cos_median": 0.9410790842869072
+    },
+    {
+      "tensor": "layer1.0.conv2.weight",
+      "relative_change": 0.48774833141940155,
+      "channel_cos_min": 0.8309340636113031,
+      "channel_cos_median": 0.9366888077718868
+    },
+    {
+      "tensor": "layer1.1.conv1.weight",
+      "relative_change": 0.4923677058027935,
+      "channel_cos_min": 0.765650454126402,
+      "channel_cos_median": 0.9298220941344036
+    },
+    {
+      "tensor": "layer1.1.conv2.weight",
+      "relative_change": 0.4738736285668884,
+      "channel_cos_min": 0.8365158601275938,
+      "channel_cos_median": 0.9313184370638163
+    },
+    {
+      "tensor": "layer2.0.conv1.weight",
+      "relative_change": 0.47833009075263117,
+      "channel_cos_min": 0.8463684841205326,
+      "channel_cos_median": 0.9159123107971558
+    },
+    {
+      "tensor": "layer2.0.conv2.weight",
+      "relative_change": 0.5396906941542834,
+      "channel_cos_min": 0.6944050774691479,
+      "channel_cos_median": 0.8937655974194816
+    },
+    {
+      "tensor": "layer2.0.downsample.0.weight",
+      "relative_change": 0.29873938549074114,
+      "channel_cos_min": 0.9065980340663783,
+      "channel_cos_median": 0.9640829726129518
+    },
+    {
+      "tensor": "layer2.1.conv1.weight",
+      "relative_change": 0.5529320280329721,
+      "channel_cos_min": 0.6023312091913138,
+      "channel_cos_median": 0.8671987080231389
+    },
+    {
+      "tensor": "layer2.1.conv2.weight",
+      "relative_change": 0.5736100366768735,
+      "channel_cos_min": 0.5805104521497216,
+      "channel_cos_median": 0.8616908895151243
+    },
+    {
+      "tensor": "layer3.0.conv1.weight",
+      "relative_change": 0.60037213527944,
+      "channel_cos_min": 0.3525092000172068,
+      "channel_cos_median": 0.8245748291789672
+    },
+    {
+      "tensor": "layer3.0.conv2.weight",
+      "relative_change": 0.5853516077038597,
+      "channel_cos_min": -0.2583775623408827,
+      "channel_cos_median": 0.8551634413723825
+    },
+    {
+      "tensor": "layer3.0.downsample.0.weight",
+      "relative_change": 0.34381197140597125,
+      "channel_cos_min": 0.4583488514080969,
+      "channel_cos_median": 0.9527470509011742
+    },
+    {
+      "tensor": "layer3.1.conv1.weight",
+      "relative_change": 0.5700296351124755,
+      "channel_cos_min": 0.04615454074197373,
+      "channel_cos_median": 0.792439579723641
+    },
+    {
+      "tensor": "layer3.1.conv2.weight",
+      "relative_change": 0.5453330019173427,
+      "channel_cos_min": -0.3524440787267012,
+      "channel_cos_median": 0.8717632475515653
+    },
+    {
+      "tensor": "layer4.0.conv1.weight",
+      "relative_change": 0.5601023288454006,
+      "channel_cos_min": 0.35258179938797246,
+      "channel_cos_median": 0.8447734122019777
+    },
+    {
+      "tensor": "layer4.0.conv2.weight",
+      "relative_change": 0.4885595634321133,
+      "channel_cos_min": -0.8101119200714108,
+      "channel_cos_median": 0.9107447502476119
+    },
+    {
+      "tensor": "layer4.0.downsample.0.weight",
+      "relative_change": 0.3594007329754799,
+      "channel_cos_min": -0.49739802292508156,
+      "channel_cos_median": 0.9532403277213459
+    },
+    {
+      "tensor": "layer4.1.conv1.weight",
+      "relative_change": 0.5961817111894866,
+      "channel_cos_min": -0.27903566724127865,
+      "channel_cos_median": 0.8447016075159426
+    },
+    {
+      "tensor": "layer4.1.conv2.weight",
+      "relative_change": 0.47685738554401247,
+      "channel_cos_min": -0.8252724664630402,
+      "channel_cos_median": 0.9000499022374415
+    },
+    {
+      "tensor": "fc.weight",
+      "relative_change": 0.12598806027415102,
+      "channel_cos_min": 0.9937220918849243,
+      "channel_cos_median": 0.9937220918849243
+    }
+  ]
+}

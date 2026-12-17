@@ -1,0 +1,15 @@
+{
+  "ecgs": 2151,
+  "patients": 1861,
+  "age_min": 18.0,
+  "age_max": 89.0,
+  "max_original_discrepancy_vs_archive_years": 22.045292248046877,
+  "predictions_sha256": "f80613052d1fec625de6a8fd42cfba89f7016e91261d8b371bb6b41b39443585",
+  "targeted_sha256": "01ee0c48250090b3e163a3ef811355ebd9b777241cf9795d091cda6cf3d68dc9",
+  "comparison_sha256": "18fc6dd1433fbc4c71babdb24b4ff05725eb999c93026ee0fd918c874dc75be4",
+  "original_sha256": "1e55d013bacee42a9cb6d39f1cb85797c272d94319d21e599c4e04c28d52d445",
+  "cross_split_patient_overlap": 0,
+  "manifest_ecg_ids_match_all_three_saved_splits": true,
+  "torch_version": "2.6.0+cu124",
+  "device": "cuda"
+}

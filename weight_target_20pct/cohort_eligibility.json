@@ -1,0 +1,22 @@
+{
+  "PTB-XL, all folds": {
+    "raw": 21799,
+    "eligible": 21373
+  },
+  "PTB-XL, fold 10": {
+    "raw": 2198,
+    "eligible": 2151
+  },
+  "LUDB": {
+    "raw": 200,
+    "eligible": 195
+  },
+  "Chapman-Shaoxing": {
+    "raw": 10247,
+    "eligible": 10103
+  },
+  "SaMi-Trop": {
+    "raw": 1631,
+    "eligible": 1620
+  }
+}

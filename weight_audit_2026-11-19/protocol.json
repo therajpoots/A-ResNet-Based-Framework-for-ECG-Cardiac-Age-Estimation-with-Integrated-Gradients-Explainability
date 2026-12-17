@@ -1,0 +1,16 @@
+{
+  "scope": "ECG-only prediction of recorded chronological age in years",
+  "base": "The supplied epoch-17 best_model.pth",
+  "reference": "Epoch 10 from the same training run. No cross-validation checkpoints.",
+  "candidates": [
+    {"name": "cap_late_gain", "rule": "Epoch 17 alone. In each stage-3/4 convolution, cap unusually high output-filter gains at median log gain plus three scaled MADs. Preserve the affine intercept."},
+    {"name": "stabilize_late_filters", "rule": "In each stage-3/4 convolution, average the inference-time affine maps of the 10% of filters with the lowest directional agreement across the two epochs, with equal weight. Leave other channels and the head as supplied."},
+    {"name": "blend_quarter", "rule": "Use 75% of epoch 17 and 25% of epoch 10 for all floating checkpoint tensors. Carry integer counters from epoch 17."},
+    {"name": "blend_half", "rule": "Use an equal-weight mean of all floating tensors from the two snapshots. Carry integer counters from epoch 17."},
+    {"name": "blend_preserve_gain", "rule": "Mix inference-time convolution and batch-normalization affine maps 75:25, restoring each filter's interpolated magnitude. Mix the affine intercepts and final head 75:25."}
+  ],
+  "selection": "Split fold 9 by patient using SHA-256 of cardiac-age-v1|<integer patient ID>, first eight digest bytes interpreted big-endian, modulo 3. Remainder 0 is confirmation. Select the fixed edit with the lowest recording-weighted screening MAE. Break exact ties in listed order. Compare only that edit and the original on confirmation. Archive and test that one edit even if confirmation fails, marking failure explicitly. No revision after validation or test.",
+  "test": "PTB-XL fold 10, all eligible records. Both models see identical raw 100-Hz ECGs. Report recording-weighted MAE overall and for ages 18-29, 30-39, 40-49, 50-59, 60-69, 70-79, 80-89, as well as repository broad bands and observed single-year ages. Confidence intervals use 5,000 paired patient-cluster bootstrap resamples.",
+  "external": "Once the checkpoint is locked, run the same pair on eligible Chapman-Shaoxing and SaMi-Trop records (18 through 89) with the repository's existing cohort-specific signal preprocessing. Report separately. These datasets do not enter selection.",
+  "direction": "Improvement equals original MAE minus edited MAE, so a positive value favors the edit."
+}

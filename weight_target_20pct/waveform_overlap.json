@@ -1,0 +1,34 @@
+{
+  "train_validation_identical_fingerprints": 0,
+  "cohorts": {
+    "test": {
+      "recordings": 2151,
+      "duplicates_with_development": 0,
+      "repeated_fingerprints_within_cohort": 0,
+      "original_mae_excluding_development_matches": 8.253916649000464,
+      "selected_mae_excluding_development_matches": 6.931223626804042
+    },
+    "ludb": {
+      "recordings": 195,
+      "duplicates_with_development": 0,
+      "repeated_fingerprints_within_cohort": 0,
+      "original_mae_excluding_development_matches": 9.24770653846154,
+      "selected_mae_excluding_development_matches": 8.327696761106834
+    },
+    "chapman": {
+      "recordings": 10103,
+      "duplicates_with_development": 0,
+      "repeated_fingerprints_within_cohort": 13,
+      "original_mae_excluding_development_matches": 9.40295915035138,
+      "selected_mae_excluding_development_matches": 8.388837329942284
+    },
+    "sami": {
+      "recordings": 1620,
+      "duplicates_with_development": 0,
+      "repeated_fingerprints_within_cohort": 0,
+      "original_mae_excluding_development_matches": 10.599660741975308,
+      "selected_mae_excluding_development_matches": 8.922052136173955
+    }
+  },
+  "method": "Matches require identical SHA-256 hashes of the 400 Hz waveform after per-lead centering, joint RMS normalization and rounding to 0.002 normalized units. This detects identical standardized waveforms, not other visits or every near-duplicate."
+}

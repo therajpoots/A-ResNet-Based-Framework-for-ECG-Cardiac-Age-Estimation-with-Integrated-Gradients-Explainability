@@ -1,0 +1,11 @@
+{
+  "raw_records": 10247,
+  "eligible_paired_records": 10103,
+  "age_min": 18.0,
+  "age_max": 89.0,
+  "predictions_sha256": "305d8d76c01f57e6cc3bed295a1d72765cf5f3fa711e3836c9ad8415f0c4728c",
+  "targeted_sha256": "01ee0c48250090b3e163a3ef811355ebd9b777241cf9795d091cda6cf3d68dc9",
+  "original_model_only_uses_waveforms": true,
+  "preprocessing": "scripts/evaluate_chapman.py",
+  "device": "cuda"
+}

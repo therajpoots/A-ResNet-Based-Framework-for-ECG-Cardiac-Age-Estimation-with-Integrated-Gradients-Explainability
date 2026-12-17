@@ -1,0 +1,10 @@
+{
+  "records": 19222,
+  "shape": [
+    19222,
+    12,
+    4096
+  ],
+  "manifest_sha256": "c8da24624cd775529209b941a3c13711b4bae45943b300eafd85068c6fc4e049",
+  "waveform_sha256": "bf73d3d7902f245192e74f7eb6e2bbfa820440442a4c5391615f5acd065d5280"
+}

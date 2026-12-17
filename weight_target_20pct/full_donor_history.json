@@ -1,0 +1,26 @@
+[
+  {
+    "epoch": 0,
+    "screen_mae": 7.642255363268443
+  },
+  {
+    "epoch": 1,
+    "screen_mae": 7.861551643030134,
+    "seconds": 39.3
+  },
+  {
+    "epoch": 2,
+    "screen_mae": 8.384810199303743,
+    "seconds": 39.1
+  },
+  {
+    "epoch": 3,
+    "screen_mae": 7.714128575426467,
+    "seconds": 39.1
+  },
+  {
+    "epoch": 4,
+    "screen_mae": 7.794814470141405,
+    "seconds": 39.1
+  }
+]

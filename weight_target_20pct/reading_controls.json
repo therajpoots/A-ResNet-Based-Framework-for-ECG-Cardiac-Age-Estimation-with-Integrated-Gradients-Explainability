@@ -1,0 +1,35 @@
+{
+  "reference": "https://arxiv.org/abs/2611.08070",
+  "sample": "2048 training-patient diagnostics, 2132 unmodified fold-9 validation ECGs",
+  "age_error_permutations": {
+    "permutations": 199,
+    "seed": 140517,
+    "observed_improvement_years": 0.003115035803189059,
+    "null_median_years": -0.0016217526977992947,
+    "null_interval_years": [
+      -0.013088178545180629,
+      0.008470889864451258
+    ],
+    "null_as_good_or_better": 51,
+    "one_sided_empirical_tail_fraction": 0.26
+  },
+  "function_preserving_hidden_permutation": {
+    "block": "layer4.1",
+    "channels": 512,
+    "changed_stored_values": 3672064,
+    "ecgs": 2132,
+    "maximum_prediction_change_years": 1.52587890625e-05
+  },
+  "incorrect_limb_lead_identity": {
+    "permutation": [
+      2,
+      5,
+      0,
+      4,
+      1,
+      3
+    ],
+    "validation_mae": 9.134301913835765,
+    "original_mae": 8.128060884815667
+  }
+}

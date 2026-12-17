@@ -1,0 +1,141 @@
+cohort,candidate,ecgs,mae
+PTB-XL fold 10,base,2151,8.253916649000464
+PTB-XL fold 10,donor,2151,7.486447713156672
+PTB-XL fold 10,code,2151,8.37577629800093
+PTB-XL fold 10,beat,2151,11.672522576011158
+PTB-XL fold 10,limb_projection,2151,8.253911155741516
+PTB-XL fold 10,contrast_head,2151,8.229177600185961
+PTB-XL fold 10,donor_alignment,2151,8.174921430497443
+PTB-XL fold 10,distilled_head,2151,8.199043857740586
+PTB-XL fold 10,chronology_head,2151,8.202416555555555
+PTB-XL fold 10,local_tail,2151,8.21017039748954
+PTB-XL fold 10,code_tail,2151,7.864330973965599
+PTB-XL fold 10,full_donor,2151,7.482455386331939
+PTB-XL fold 10,full_code,2151,7.664480629939564
+PTB-XL fold 10,local_probe,2151,7.4683788972570895
+PTB-XL fold 10,code_probe,2151,7.510690844723384
+PTB-XL fold 10,beat_probe,2151,9.693126754532777
+PTB-XL fold 10,fused_probe,2151,7.113311986982799
+PTB-XL fold 10,fusion_mlp,2151,7.084561953045095
+PTB-XL fold 10,fusion_tree,2151,7.020461774058577
+PTB-XL fold 10,founder_probe,2151,8.264824129707113
+PTB-XL fold 10,founder_fused,2151,6.997358884239889
+PTB-XL fold 10,founder_mlp,2151,6.96948009809391
+PTB-XL fold 10,wave_kernel,2151,7.102867490934449
+PTB-XL fold 10,founder_tree,2151,6.957718048349604
+PTB-XL fold 10,age_tree,2151,7.072648962343097
+PTB-XL fold 10,beat_finetuned,2151,8.400377693630869
+PTB-XL fold 10,local_pair,2151,7.598756331723549
+PTB-XL fold 10,source_transfer,2151,7.653798807245548
+PTB-XL fold 10,regularized_fusion,2151,7.023279465539832
+PTB-XL fold 10,foundation_fusion,2151,6.931223626804042
+PTB-XL fold 10,independent_readouts,2151,6.98021758206774
+PTB-XL fold 10,two_trees,2151,6.987717652420619
+PTB-XL fold 10,all_learned_families,2151,6.96795898723026
+PTB-XL fold 10,multiscale_transfer,2151,6.955912406474477
+PTB-XL fold 10,beat_and_record,2151,7.069881505270106
+LUDB,base,195,9.24770653846154
+LUDB,donor,195,9.27315483076923
+LUDB,code,195,8.742391158974359
+LUDB,beat,195,14.532123969230769
+LUDB,limb_projection,195,9.29309121025641
+LUDB,contrast_head,195,9.195764538461539
+LUDB,donor_alignment,195,9.039998825641025
+LUDB,distilled_head,195,9.058729066666668
+LUDB,chronology_head,195,9.058686492307693
+LUDB,local_tail,195,9.169387702564103
+LUDB,code_tail,195,7.996320671794872
+LUDB,full_donor,195,9.22823555897436
+LUDB,full_code,195,7.724157082051281
+LUDB,local_probe,195,8.973464907692307
+LUDB,code_probe,195,7.57813797948718
+LUDB,beat_probe,195,11.200856907692307
+LUDB,fused_probe,195,8.439443374358975
+LUDB,fusion_mlp,195,8.454551938461538
+LUDB,fusion_tree,195,8.14143176923077
+LUDB,founder_probe,195,8.525874835897437
+LUDB,founder_fused,195,8.455511707692308
+LUDB,founder_mlp,195,8.42307061025641
+LUDB,wave_kernel,195,8.39346663076923
+LUDB,founder_tree,195,8.235475312820514
+LUDB,age_tree,195,8.508897743589744
+LUDB,beat_finetuned,195,8.865066733333332
+LUDB,local_pair,195,8.852987739367363
+LUDB,source_transfer,195,9.44584109640529
+LUDB,regularized_fusion,195,8.29795057182638
+LUDB,foundation_fusion,195,8.327696761106834
+LUDB,independent_readouts,195,8.037269834371713
+LUDB,two_trees,195,8.349316611656775
+LUDB,all_learned_families,195,8.191144551986303
+LUDB,multiscale_transfer,195,7.964112817324125
+LUDB,beat_and_record,195,7.916820477216672
+Chapman-Shaoxing,base,10103,9.40295915035138
+Chapman-Shaoxing,donor,10103,9.254892259823816
+Chapman-Shaoxing,code,10103,10.333253164703553
+Chapman-Shaoxing,beat,10103,11.618552551222411
+Chapman-Shaoxing,limb_projection,10103,9.40298931634168
+Chapman-Shaoxing,contrast_head,10103,9.359156395130158
+Chapman-Shaoxing,donor_alignment,10103,9.308143017717509
+Chapman-Shaoxing,distilled_head,10103,9.298379289715927
+Chapman-Shaoxing,chronology_head,10103,9.29725936197169
+Chapman-Shaoxing,local_tail,10103,9.354389155597346
+Chapman-Shaoxing,code_tail,10103,8.791881522270613
+Chapman-Shaoxing,full_donor,10103,9.242525607839255
+Chapman-Shaoxing,full_code,10103,8.776516576165495
+Chapman-Shaoxing,local_probe,10103,8.946068962288429
+Chapman-Shaoxing,code_probe,10103,8.784729295654754
+Chapman-Shaoxing,beat_probe,10103,10.433490623676136
+Chapman-Shaoxing,fused_probe,10103,8.488218019202217
+Chapman-Shaoxing,fusion_mlp,10103,8.57576887726418
+Chapman-Shaoxing,fusion_tree,10103,8.394683838364841
+Chapman-Shaoxing,founder_probe,10103,9.127661178956746
+Chapman-Shaoxing,founder_fused,10103,8.46200360318717
+Chapman-Shaoxing,founder_mlp,10103,8.523305994655054
+Chapman-Shaoxing,wave_kernel,10103,8.450964978521231
+Chapman-Shaoxing,founder_tree,10103,8.348951193704842
+Chapman-Shaoxing,age_tree,10103,8.54761932594279
+Chapman-Shaoxing,beat_finetuned,10103,9.99116597248342
+Chapman-Shaoxing,local_pair,10103,9.061052556676486
+Chapman-Shaoxing,source_transfer,10103,8.644589850642104
+Chapman-Shaoxing,regularized_fusion,10103,8.427851064473646
+Chapman-Shaoxing,foundation_fusion,10103,8.388837329942284
+Chapman-Shaoxing,independent_readouts,10103,8.29059027676817
+Chapman-Shaoxing,two_trees,10103,8.418095908306098
+Chapman-Shaoxing,all_learned_families,10103,8.38250138506398
+Chapman-Shaoxing,multiscale_transfer,10103,8.270463882077392
+Chapman-Shaoxing,beat_and_record,10103,8.461746139926603
+SaMi-Trop,base,1620,10.599660741975308
+SaMi-Trop,donor,1620,10.544890045679011
+SaMi-Trop,code,1620,9.953210935802469
+SaMi-Trop,beat,1620,10.650015548148147
+SaMi-Trop,limb_projection,1620,10.599252557407405
+SaMi-Trop,contrast_head,1620,10.660812474691356
+SaMi-Trop,donor_alignment,1620,10.675001398765435
+SaMi-Trop,distilled_head,1620,10.549835040740742
+SaMi-Trop,chronology_head,1620,10.544700464197529
+SaMi-Trop,local_tail,1620,10.603735767283952
+SaMi-Trop,code_tail,1620,8.274690594444444
+SaMi-Trop,full_donor,1620,10.526894538271605
+SaMi-Trop,full_code,1620,8.234335377160493
+SaMi-Trop,local_probe,1620,10.264770392901235
+SaMi-Trop,code_probe,1620,8.527764332098766
+SaMi-Trop,beat_probe,1620,10.23924862919753
+SaMi-Trop,fused_probe,1620,8.990509592592591
+SaMi-Trop,fusion_mlp,1620,9.046075738888888
+SaMi-Trop,fusion_tree,1620,8.964267519135802
+SaMi-Trop,founder_probe,1620,9.623083232716048
+SaMi-Trop,founder_fused,1620,8.879401370987654
+SaMi-Trop,founder_mlp,1620,8.964080656790124
+SaMi-Trop,wave_kernel,1620,8.787231193209877
+SaMi-Trop,founder_tree,1620,8.968431019135803
+SaMi-Trop,age_tree,1620,9.34091663765432
+SaMi-Trop,beat_finetuned,1620,10.37909682654321
+SaMi-Trop,local_pair,1620,10.285319412490468
+SaMi-Trop,source_transfer,1620,8.81050466097922
+SaMi-Trop,regularized_fusion,1620,8.907853924786602
+SaMi-Trop,foundation_fusion,1620,8.922052136173955
+SaMi-Trop,independent_readouts,1620,8.460006300019629
+SaMi-Trop,two_trees,1620,9.104265746363888
+SaMi-Trop,all_learned_families,1620,8.720604898311473
+SaMi-Trop,multiscale_transfer,1620,8.49471378326416
+SaMi-Trop,beat_and_record,1620,8.556212610079918

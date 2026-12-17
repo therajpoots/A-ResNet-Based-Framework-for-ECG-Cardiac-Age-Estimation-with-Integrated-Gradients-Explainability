@@ -1,0 +1,48 @@
+{
+  "runtime": "CPU single record from WFDB versus GPU/CPU batch from cached waveforms",
+  "cases": [
+    {
+      "cohort": "test",
+      "record_id": 9,
+      "selected_absolute_difference": 2.599467336494854e-06,
+      "compact_absolute_difference": 2.335034179878903e-05,
+      "baseline_absolute_difference": 1.4858886721924591e-05
+    },
+    {
+      "cohort": "test",
+      "record_id": 9803,
+      "selected_absolute_difference": 6.385149134757739e-06,
+      "compact_absolute_difference": 1.3046874997257873e-05,
+      "baseline_absolute_difference": 1.7036132817338512e-05
+    },
+    {
+      "cohort": "test",
+      "record_id": 21826,
+      "selected_absolute_difference": 2.200087223513947e-06,
+      "compact_absolute_difference": 1.8837890621625775e-05,
+      "baseline_absolute_difference": 3.874511719459406e-06
+    },
+    {
+      "cohort": "ludb",
+      "record_id": 1,
+      "selected_absolute_difference": 1.2604222249024133e-05,
+      "compact_absolute_difference": 5.590820322254331e-07,
+      "baseline_absolute_difference": 2.8320312850382834e-07
+    },
+    {
+      "cohort": "ludb",
+      "record_id": 99,
+      "selected_absolute_difference": 7.4672345284909625e-06,
+      "compact_absolute_difference": 2.64755859404886e-05,
+      "baseline_absolute_difference": 2.3353271487280836e-05
+    },
+    {
+      "cohort": "ludb",
+      "record_id": 200,
+      "selected_absolute_difference": 8.039793947034468e-06,
+      "compact_absolute_difference": 4.303710937847427e-06,
+      "baseline_absolute_difference": 6.701660169028401e-07
+    }
+  ],
+  "maximum_selected_absolute_difference_years": 1.2604222249024133e-05
+}

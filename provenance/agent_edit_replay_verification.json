@@ -1,0 +1,28 @@
+{
+  "original_checkpoint_sha256": "1e55d013bacee42a9cb6d39f1cb85797c272d94319d21e599c4e04c28d52d445",
+  "historical_edit_sha256": "1181fe03f9376f8a0e1fc44a0372b44883b438b8baaff7691b0ca3cf4ba000d8",
+  "replayed_checkpoint_sha256": "0a04489df9853aa8a60e4897c804fe9476f4125ce53aeab99511e908d022865c",
+  "historical_tensor_comparison": "All tensors bitwise identical",
+  "changed_parameters": {
+    "fc.weight": 16,
+    "fc.bias": 1
+  },
+  "original_model_sha256_after": "1e55d013bacee42a9cb6d39f1cb85797c272d94319d21e599c4e04c28d52d445",
+  "diagnostic_training_subjects": 2048,
+  "gradient_or_optimizer_steps": 0,
+  "historical_editor": "GPT-6.2 Astra, confirmed from the original editing session on 2026-11-19",
+  "replay": "Fixed diagnostic and edit re-executed locally; no model selection or weight training.",
+  "worst_absolute_base_parity_years_by_site": {
+    "test": 0.0001396484374964757,
+    "ludb": 3.723144530454192e-06,
+    "chapman": 3.813476567415819e-06,
+    "sami": 3.8061523497390226e-06,
+    "sph": 7.105427357601002e-15,
+    "mimic": 7.105427357601002e-15
+  },
+  "bootstrap_draws": 2000,
+  "seed": 20261120,
+  "evaluation": "Native low-rate inputs for PTB-XL, Shandong and MIMIC. Frozen penultimate activations for LUDB, Chapman and SaMi-Trop.",
+  "torch": "2.13.0+cpu",
+  "python": "3.14.5"
+}

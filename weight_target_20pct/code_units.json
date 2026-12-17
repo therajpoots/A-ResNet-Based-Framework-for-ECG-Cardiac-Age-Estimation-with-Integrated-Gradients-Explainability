@@ -1,0 +1,10 @@
+{
+  "selected_gain": 2.0,
+  "training_sample_ecgs": 768,
+  "training_sample_mae": {
+    "1.0": 8.923623616496721,
+    "2.0": 8.588076293468475,
+    "10.0": 15.26315755272905
+  },
+  "native_sami_max_discrepancy_years": 6.70068359340803e-05
+}

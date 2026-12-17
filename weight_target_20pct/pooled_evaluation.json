@@ -1,0 +1,20 @@
+{
+  "evaluation_recordings": 14069,
+  "cohorts": [
+    "test",
+    "ludb",
+    "chapman",
+    "sami"
+  ],
+  "original_mae": 9.362927300092393,
+  "selected_mae": 8.22653428777312,
+  "reduction_percent": 12.137155142794487,
+  "paired_pct_ci95": [
+    11.38954315667289,
+    12.911977575636527
+  ],
+  "bootstrap": "5000 cohort-stratified paired replicates, patient clusters for PTB and record IDs for external sources",
+  "equal_cohort_original_mae": 9.37606076994716,
+  "equal_cohort_selected_mae": 8.142452463506778,
+  "equal_cohort_reduction_percent": 13.156999903354228
+}

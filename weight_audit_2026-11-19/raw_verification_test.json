@@ -1,0 +1,9 @@
+{
+  "split": "test",
+  "fold": 10,
+  "records": 2151,
+  "raw_source": "D:\\data from previous laptop\\d drive data\\RESEARCH\\ptb-xl-a-large-publicly-available-electrocardiography-dataset-1.0.3",
+  "max_waveform_difference_mv": 0.0,
+  "age_patient_fold_file_id_match": true,
+  "metadata_sha256": "2d2f213e2a75d918a2a5411d280be94b6f664408a2ff6227ddd5d67b9247e04e"
+}

@@ -1,0 +1,10 @@
+{
+  "population": "Fold 9 confirmation patients",
+  "ecgs": 769,
+  "positive_to_negative_sign_flips": 9,
+  "largest_decomposition_discrepancy_years": 1.2921890973814631e-05,
+  "combined_mean_years_added": 0.03159956070164555,
+  "combined_maximum_years_added": 0.23291397094726562,
+  "combined_minimum_years_added": 0.0053863525390625,
+  "explanation": "Nonnegative global-average-pooled ReLU features multiplied by nine positive weight changes."
+}

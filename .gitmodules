@@ -1,0 +1,9 @@
+[submodule "weight_target_20pct/upstream_code_age"]
+	path = weight_target_20pct/upstream_code_age
+	url = https://github.com/antonior92/ecg-age-prediction.git
+[submodule "weight_target_20pct/upstream_beat_age"]
+	path = weight_target_20pct/upstream_beat_age
+	url = https://github.com/chiangfish/beat-age.git
+[submodule "weight_target_20pct/upstream_founder"]
+	path = weight_target_20pct/upstream_founder
+	url = https://github.com/PKUDigitalHealth/ECGFounder.git

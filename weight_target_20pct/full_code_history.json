@@ -1,0 +1,46 @@
+[
+  {
+    "epoch": 0,
+    "screen_mae": 8.555605912855768
+  },
+  {
+    "epoch": 1,
+    "screen_mae": 7.908469479309664,
+    "seconds": 188.0
+  },
+  {
+    "epoch": 2,
+    "screen_mae": 7.972489599786256,
+    "seconds": 188.4
+  },
+  {
+    "epoch": 3,
+    "screen_mae": 7.783228747563072,
+    "seconds": 188.1
+  },
+  {
+    "epoch": 4,
+    "screen_mae": 7.761729288695931,
+    "seconds": 472.5
+  },
+  {
+    "epoch": 5,
+    "screen_mae": 7.7392004395091,
+    "seconds": 486.6
+  },
+  {
+    "epoch": 6,
+    "screen_mae": 7.731193093280974,
+    "seconds": 486.7
+  },
+  {
+    "epoch": 7,
+    "screen_mae": 7.707528755932456,
+    "seconds": 3294.4
+  },
+  {
+    "epoch": 8,
+    "screen_mae": 7.716716417912954,
+    "seconds": 459.3
+  }
+]

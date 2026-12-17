@@ -1,0 +1,10 @@
+{
+  "file": "ecg_age_model.zip",
+  "sha256": "abecb850507452fe0ce73ff830f00b329da8b930444302e9e2388bd30701beb4",
+  "bytes": 592827166,
+  "relocated_cli_check": {
+    "cohort": "LUDB",
+    "record_id": 1,
+    "absolute_difference_years": 1.2604222249024133e-05
+  }
+}
